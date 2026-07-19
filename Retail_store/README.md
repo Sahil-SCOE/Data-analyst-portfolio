@@ -57,6 +57,12 @@ retail-store-sales-eda/
 - Online and in-store channels perform almost identically in both revenue
   and average transaction size.
 
+
+## Dashboard overview
+![Dashboard output 1](output/dashboard1.png)
+![Dashboard output 2](output/dashboard2.png)
+![Dashboard output 3](output/dashboard3.png)
+
 ## Running the dashboard
 ```bash
 pip install -r requirements.txt
